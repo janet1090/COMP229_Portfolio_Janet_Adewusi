@@ -1,3 +1,5 @@
+const documentUrl = (filename) => `${import.meta.env.BASE_URL}${encodeURIComponent(filename)}`
+
 function Education() {
   return (
     <main className="page-section education-page">
@@ -44,7 +46,7 @@ function Education() {
               <span>Completed June 2026 · Valid until June 2031</span>
               <a
                 className="certificate-button"
-                href="/SmartServeOntario_eCertificate_2031_06_11.pdf"
+                href={documentUrl('SmartServeOntario_eCertificate_2031_06_11.pdf')}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -57,7 +59,7 @@ function Education() {
               <span>Completed September 2026</span>
               <a
                 className="certificate-button"
-                href="/Food Handler wall english certificate (1).pdf"
+                href={documentUrl('Food Handler wall english certificate (1).pdf')}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -70,7 +72,7 @@ function Education() {
               <span>Completed June 2026 · Valid until June 2029</span>
               <a
                 className="certificate-button"
-                href="/5713252.pdf"
+                href={documentUrl('5713252.pdf')}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -83,7 +85,7 @@ function Education() {
               <span>Completed September 2026</span>
               <a
                 className="certificate-button"
-                href="/certificate.pdf"
+                href={documentUrl('certificate.pdf')}
                 target="_blank"
                 rel="noreferrer"
               >
