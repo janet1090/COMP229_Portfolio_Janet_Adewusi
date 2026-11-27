@@ -15,17 +15,17 @@ function About() {
 
         <div className="about-content">
           <p className="page-description">
-            I am Adetoun Janet Adewusi, a Software Engineering Technology -
-            Artificial Intelligence student at Centennial College. I am building
-            my skills in programming, web development, artificial intelligence,
-            and software design while working toward a career where I can create
-            useful technology for real people.
+            I am an Advanced Diploma co-op student in Software Engineering
+            Technology - Artificial Intelligence at Centennial College, with a
+            3.9/4.5 GPA. My work brings together web development, AI systems,
+            databases and technical communication.
           </p>
 
           <p className="page-description">
-            I value curiosity, creativity, continuous learning, and clear
-            communication. I enjoy taking an idea from its first stage and
-            developing it into an organized, user-friendly solution.
+            Alongside school, I work as an Omni-Channel Specialist at Best Buy.
+            That experience has strengthened the way I listen, explain technology
+            clearly and solve problems for people with different needs. I value
+            curiosity, continuous learning and organized, user-focused solutions.
           </p>
 
           <div className="skill-tags">
@@ -35,16 +35,17 @@ function About() {
             <span>HTML & CSS</span>
             <span>Git & GitHub</span>
             <span>Artificial Intelligence</span>
+            <span>SQL & Databases</span>
+            <span>Technical Documentation</span>
           </div>
 
-          {/* We will add your actual resume PDF into the public folder later. */}
           <a
             className="primary-button resume-button"
             href="/Adetoun-Janet-Adewusi-Resume.pdf"
             target="_blank"
             rel="noreferrer"
           >
-            View My Résumé (PDF)
+            Download My Résumé (PDF)
           </a>
         </div>
       </div>

@@ -1,16 +1,44 @@
-# React + Vite
+# Janet Adewusi | Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React portfolio for **Adetoun Janet Adewusi**, a Software Engineering Technology - Artificial Intelligence co-op student at Centennial College. The site presents selected work in AI, data engineering, Java, databases and web development, alongside education, skills and professional contact links.
 
-Currently, two official plugins are available:
+## Highlights
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Multi-page React interface with responsive navigation and reusable components.
+- Project cards with direct GitHub links and walkthrough videos where available.
+- Dedicated pages for technical focus, education, certifications and contact information.
+- Downloadable resume plus LinkedIn and GitHub links.
+- Accessible semantic structure and responsive CSS.
 
-## React Compiler
+## Featured projects
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Project | Focus |
+| --- | --- |
+| ReqMind RAG Requirements Assistant | Python, LangChain, ChromaDB, retrieval-augmented generation |
+| Joe Weather Data Pipeline | Python, Pandas, APIs, ETL |
+| Hospital Patient Records Application | Java, JavaFX, JDBC, MySQL |
+| AI Search Algorithms | Python, graph search, BFS/DFS |
+| MERN Portfolio Backend | Node.js, Express, MongoDB, JWT |
+| Oracle SQL Database Projects | database design, constraints and SQL queries |
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+Open the local address printed by Vite, usually `http://localhost:5173`.
+
+## Validate before publishing
+
+```bash
+npm run build
+npm run lint
+```
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/janet-adewusi-b044763a0/)
+- [GitHub](https://github.com/janet1090)
+- Email: [aadewus7@my.centennialcollege.ca](mailto:aadewus7@my.centennialcollege.ca)

@@ -447,6 +447,104 @@ a {
   line-height: 1.65;
 }
 
+/* Project showcase cards */
+
+.projects-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.project-card {
+  display: flex;
+  min-height: 460px;
+  flex-direction: column;
+}
+
+.project-visual {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+  padding: 23px;
+  color: white;
+  isolation: isolate;
+}
+
+.project-visual span {
+  position: relative;
+  z-index: 2;
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -0.08em;
+}
+
+.project-shape {
+  position: absolute;
+  z-index: 1;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.project-shape-one {
+  width: 165px;
+  height: 165px;
+  right: -15px;
+  bottom: -70px;
+  border-radius: 50%;
+}
+
+.project-shape-two {
+  width: 104px;
+  height: 104px;
+  right: 84px;
+  top: 24px;
+  border-radius: 18px;
+  transform: rotate(24deg);
+}
+
+.project-violet .project-visual { background: linear-gradient(135deg, #43258b, #8b4de6); }
+.project-blue .project-visual { background: linear-gradient(135deg, #0b4d78, #1677b9); }
+.project-coral .project-visual { background: linear-gradient(135deg, #8f3037, #e36457); }
+.project-green .project-visual { background: linear-gradient(135deg, #166451, #32aa87); }
+.project-gold .project-visual { background: linear-gradient(135deg, #76531a, #d49a2c); }
+.project-pink .project-visual { background: linear-gradient(135deg, #8b2559, #d84d8a); }
+
+.project-card-content {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.project-tags span {
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #5d3d66;
+  background: #f7edf5;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.project-links a {
+  color: #8d1d57;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Education page */
 
 .education-highlight {
@@ -509,6 +607,15 @@ a {
   margin-top: 5px;
   color: #776b80;
   font-size: 0.86rem;
+}
+
+.achievement-note {
+  margin: 0 0 18px;
+  padding: 15px 17px;
+  border-left: 4px solid #7c3aed;
+  color: #4f435b;
+  background: #f7f1ff;
+  line-height: 1.6;
 }
 
 /* Services page */

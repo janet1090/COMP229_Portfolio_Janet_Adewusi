@@ -1,12 +1,11 @@
 function Services() {
   return (
     <main className="page-section services-page">
-      <p className="section-label">WHAT I CAN HELP WITH</p>
-      <h1 className="page-heading">Practical skills for thoughtful solutions.</h1>
+      <p className="section-label">TECHNICAL FOCUS</p>
+      <h1 className="page-heading">Skills I bring to a team.</h1>
       <p className="page-description">
-        I am continuing to grow as a developer and enjoy contributing to projects
-        where I can combine technical skills, organization, and user-focused
-        thinking.
+        I am growing as a developer through projects, coursework and customer-facing
+        technology work. These are the areas I can contribute to while continuing to learn.
       </p>
 
       <section className="services-grid">
@@ -26,29 +25,29 @@ function Services() {
 
         <article className="service-card">
           <span className="service-icon">02</span>
-          <h2>Java Application Development</h2>
+          <h2>Java and Database Development</h2>
           <p>
-            Building beginner-to-intermediate Java applications that use
-            object-oriented programming, methods, classes, and logical game flow.
+            Building Java applications and relational-database projects with
+            object-oriented programming, CRUD operations and SQL concepts.
           </p>
           <ul>
-            <li>Console applications</li>
-            <li>Classes and methods</li>
-            <li>Problem-solving logic</li>
+            <li>JavaFX and JDBC foundations</li>
+            <li>SQL, MySQL and Oracle SQL</li>
+            <li>Data validation and CRUD logic</li>
           </ul>
         </article>
 
         <article className="service-card">
           <span className="service-icon">03</span>
-          <h2>AI and Python Project Support</h2>
+          <h2>AI and Python Development</h2>
           <p>
-            Supporting early-stage AI and Python projects through research,
-            testing, data exploration, and clear documentation.
+            Developing AI and Python projects through retrieval, search,
+            data transformation, testing and clear documentation.
           </p>
           <ul>
             <li>Python programming</li>
-            <li>Agent-based project concepts</li>
-            <li>Testing and documentation</li>
+            <li>RAG and AI search foundations</li>
+            <li>Data pipelines and validation</li>
           </ul>
         </article>
 

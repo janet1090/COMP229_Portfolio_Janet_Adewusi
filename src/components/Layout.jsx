@@ -11,7 +11,7 @@ function Layout() {
 
         <div className="site-name">
           <p>Adetoun Janet Adewusi</p>
-          <span>Software Engineering Technology – AI</span>
+          <span>Software Engineering Technology - AI</span>
         </div>
 
         <div className="nav-links">
@@ -19,8 +19,8 @@ function Layout() {
           <Link to="/about">About Me</Link>
           <Link to="/projects">Projects</Link>
           <Link to="/education">Education</Link>
-          <Link to="/services">Services</Link>
-          <Link to="/contact">Contact Me</Link>
+          <Link to="/services">Skills</Link>
+          <Link to="/contact">Contact</Link>
         </div>
       </nav>
     </header>

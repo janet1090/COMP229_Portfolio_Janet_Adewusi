@@ -9,9 +9,9 @@ function Education() {
         <h2>Software Engineering Technology - Artificial Intelligence</h2>
         <h3>Centennial College, Toronto, Ontario</h3>
         <p>
-          Advanced Diploma program focused on programming, web application
-          development, software engineering practices, artificial intelligence,
-          databases, and systems development.
+          Advanced Diploma Co-op program | GPA: 3.9/4.5. Focused on programming,
+          web application development, software engineering practices,
+          artificial intelligence, databases and systems development.
         </p>
       </section>
 
@@ -21,18 +21,22 @@ function Education() {
 
           <div className="course-list">
             <span>Web Application Development</span>
-            <span>Programming Using Java</span>
+            <span>Java Programming</span>
             <span>Introduction to Artificial Intelligence</span>
-            <span>Software Engineering Principles</span>
+            <span>AI Systems Design</span>
             <span>Linux, Unix & Virtualization</span>
-            <span>Statistics and Data Analysis</span>
-            <span>Object-Oriented Programming</span>
+            <span>Database Concepts</span>
+            <span>College Communications 2</span>
             <span>Software Architecture</span>
           </div>
         </div>
 
         <div>
           <h2>Professional Certifications</h2>
+
+          <p className="achievement-note">
+            <strong>Academic achievement:</strong> Top Performers recognition in COMP 237 - Introduction to Artificial Intelligence (2026).
+          </p>
 
           <div className="certificate-list">
             <article>
@@ -66,7 +70,7 @@ function Education() {
               <span>Completed June 2026 · Valid until June 2029</span>
               <a
                 className="certificate-button"
-                href="/5713252(1).pdf"
+                href="/5713252.pdf"
                 target="_blank"
                 rel="noreferrer"
               >

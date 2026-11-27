@@ -1,80 +1,88 @@
-import heroImage from '../assets/hero.png'
+const projects = [
+  {
+    category: 'AI SYSTEM DESIGN',
+    title: 'ReqMind RAG Requirements Assistant',
+    description: 'A retrieval-augmented generation prototype that processes requirements PDFs, creates embeddings, retrieves relevant context and supports grounded question answering.',
+    stack: ['Python', 'LangChain', 'ChromaDB', 'Groq API'],
+    github: 'https://github.com/janet1090/reqmind-rag-requirements-assistant',
+    video: 'https://youtu.be/GPDaD_-hPpw',
+    accent: 'violet',
+  },
+  {
+    category: 'DATA ENGINEERING',
+    title: 'Joe Weather Data Pipeline',
+    description: 'An ETL pipeline that combines ECCC historical weather observations with Open-Meteo forecasts, standardizes daily records and validates the output dataset.',
+    stack: ['Python', 'Pandas', 'REST APIs', 'CSV'],
+    github: 'https://github.com/janet1090/Joe-Weather-Data-Pipeline',
+    accent: 'blue',
+  },
+  {
+    category: 'JAVA AND DATABASES',
+    title: 'Hospital Patient Records Application',
+    description: 'A JavaFX CRUD application with input validation, JDBC database connectivity and MySQL operations for creating, retrieving, updating and deleting patient records.',
+    stack: ['Java', 'JavaFX', 'JDBC', 'MySQL'],
+    github: 'https://github.com/janet1090/PatientRecordsApp2026',
+    accent: 'coral',
+  },
+  {
+    category: 'INTRODUCTION TO AI',
+    title: 'AI Search Algorithms',
+    description: 'Graph-search exercises that implement and test traversal paths, visited nodes and search behaviour, supported by a walkthrough video.',
+    stack: ['Python', 'BFS', 'DFS', 'Graph Search'],
+    github: 'https://github.com/janet1090/comp237-ai-search-algorithms',
+    video: 'https://youtu.be/0HL7erydKus',
+    accent: 'green',
+  },
+  {
+    category: 'FULL-STACK BACK END',
+    title: 'MERN Portfolio Backend',
+    description: 'A Node and Express REST API with MongoDB models, JWT authentication and endpoints for portfolio education, projects and contact data.',
+    stack: ['Node.js', 'Express', 'MongoDB', 'JWT'],
+    github: 'https://github.com/janet1090/COMP229_Assignment2_Janet_Adewusi',
+    accent: 'gold',
+  },
+  {
+    category: 'DATABASE DESIGN',
+    title: 'Oracle SQL Database Projects',
+    description: 'Practical database systems using tables, constraints, sample data and SQL queries for hotel, insurance and e-commerce scenarios.',
+    stack: ['Oracle SQL', 'Data Modelling', 'Constraints'],
+    github: 'https://github.com/janet1090/sql-database-projects',
+    accent: 'pink',
+  },
+]
 
 function Projects() {
   return (
     <main className="page-section projects-page">
       <p className="section-label">FEATURED WORK</p>
-      <h1 className="page-heading">Projects I am building.</h1>
+      <h1 className="page-heading">Projects with evidence behind them.</h1>
       <p className="page-description">
-        These projects show my growing experience in web development, interface
-        design, programming, and working with data.
+        Selected work across AI, data, databases, Java and full-stack development.
+        Each project links to its source code, documentation or walkthrough.
       </p>
 
       <section className="projects-grid">
-        <article className="project-card">
-          <img src={heroImage} alt="Movie website project preview" />
-
-          <div className="project-card-content">
-            <p className="project-number">01 / WEB DEVELOPMENT</p>
-            <h2>Movie Website</h2>
-            <p>
-              A movie-focused website created with an engaging interface that
-              helps users explore movie content in a clear and visually
-              appealing way.
-            </p>
-            <p>
-              <strong>My role:</strong> Designed the page layout, navigation,
-              visual structure, and user experience.
-            </p>
-            <p>
-              <strong>Outcome:</strong> Created a polished movie website
-              interface that demonstrates front-end development skills.
-            </p>
-          </div>
-        </article>
-
-        <article className="project-card">
-          <img src={heroImage} alt="Weather application project preview" />
-
-          <div className="project-card-content">
-            <p className="project-number">02 / IN PROGRESS</p>
-            <h2>Weather App</h2>
-            <p>
-              An in-progress weather application with an interface designed to
-              present weather information in a simple, organized format.
-            </p>
-            <p>
-              <strong>My role:</strong> Designed and developed the front-end
-              interface and planned the weather-data features.
-            </p>
-            <p>
-              <strong>Current stage:</strong> The interface is developed, and
-              future work will focus on completing the data functionality.
-            </p>
-          </div>
-        </article>
-
-        <article className="project-card">
-          <img src={heroImage} alt="Database project preview" />
-
-          <div className="project-card-content">
-            <p className="project-number">03 / DATABASE FUNDAMENTALS</p>
-            <h2>Database Project</h2>
-            <p>
-              A foundational database project created to practice organizing
-              structured information and understanding how data is stored and
-              managed.
-            </p>
-            <p>
-              <strong>My role:</strong> Worked with database concepts, records,
-              fields, tables, and basic data organization.
-            </p>
-            <p>
-              <strong>Outcome:</strong> Built a practical introduction to data
-              management and database design.
-            </p>
-          </div>
-        </article>
+        {projects.map((project, index) => (
+          <article className={`project-card project-${project.accent}`} key={project.title}>
+            <div className="project-visual" aria-hidden="true">
+              <span>{String(index + 1).padStart(2, '0')}</span>
+              <div className="project-shape project-shape-one" />
+              <div className="project-shape project-shape-two" />
+            </div>
+            <div className="project-card-content">
+              <p className="project-number">{project.category}</p>
+              <h2>{project.title}</h2>
+              <p>{project.description}</p>
+              <div className="project-tags">
+                {project.stack.map((item) => <span key={item}>{item}</span>)}
+              </div>
+              <div className="project-links">
+                <a href={project.github} target="_blank" rel="noreferrer">View GitHub</a>
+                {project.video && <a href={project.video} target="_blank" rel="noreferrer">Watch walkthrough</a>}
+              </div>
+            </div>
+          </article>
+        ))}
       </section>
     </main>
   )
