@@ -41,7 +41,7 @@ function About() {
 
           <a
             className="primary-button resume-button"
-            href="/Adetoun-Janet-Adewusi-Resume.pdf"
+            href={`${import.meta.env.BASE_URL}Adetoun-Janet-Adewusi-Resume.pdf`}
             target="_blank"
             rel="noreferrer"
           >
